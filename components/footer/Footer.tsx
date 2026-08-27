@@ -2,16 +2,16 @@
 import Link from 'next/link';
 import styles from './Footer.module.scss';
 import Image from 'next/image';
-import FacebookIcon from 'components/icons/Facebook';
-import TiktokIcon from 'components/icons/Tiktok';
-import XIcon from 'components/icons/X';
+// import FacebookIcon from 'components/icons/Facebook';
+// import TiktokIcon from 'components/icons/Tiktok';
+// import XIcon from 'components/icons/X';
 import InstagramIcon from 'components/icons/Instagram';
-import YoutubeIcon from 'components/icons/Youtube';
-import LinkedinIcon from 'components/icons/Linkedin';
-import ThreadsIcon from 'components/icons/Threads';
-import PhoneIcon from 'components/icons/Phone';
+// import YoutubeIcon from 'components/icons/Youtube';
+// import LinkedinIcon from 'components/icons/Linkedin';
+// import ThreadsIcon from 'components/icons/Threads';
+// import PhoneIcon from 'components/icons/Phone';
 import MailIcon from 'components/icons/Mail';
-import MapIcon from 'components/icons/Map';
+// import MapIcon from 'components/icons/Map';
 
 const Footer = () => {
   return (
@@ -84,14 +84,14 @@ const Footer = () => {
       </div>
 
       <div className={`${styles.footer_column}`}>
-        <Link
+        {/* <Link
           href="tel:+17034710002"
           className={`${styles.menuContent_contact_item}`}
           rel="nofollow noreferrer noopener"
         >
           <PhoneIcon />
           1.703.471.0002
-        </Link>
+        </Link> */}
 
         <Link
           href="mailto:pit-bull@alpineco.com"
@@ -102,13 +102,13 @@ const Footer = () => {
           Pit-Bull@AlpineCo.com
         </Link>
 
-        <div className={`${styles.menuContent_contact_item}`}>
+        {/* <div className={`${styles.menuContent_contact_item}`}>
           <MapIcon />
           Chantilly, Virginia, USA
-        </div>
+        </div> */}
 
         <ul className={`${styles.footer_socials}`}>
-          <li className={`${styles.footer_socials_item}`}>
+          {/* <li className={`${styles.footer_socials_item}`}>
             <Link
               href="https://www.youtube.com/c/AlpineArmoring"
               target="_blank"
@@ -116,7 +116,7 @@ const Footer = () => {
             >
               <YoutubeIcon color="white" />
             </Link>
-          </li>
+          </li> */}
           <li className={`${styles.footer_socials_item}`}>
             <Link
               href="https://www.instagram.com/pitbullvehicles/"
@@ -126,7 +126,7 @@ const Footer = () => {
               <InstagramIcon color="white" />
             </Link>
           </li>
-          <li
+          {/* <li
             className={`${styles.footer_socials_item} ${styles.footer_socials_item_x}`}
           >
             <Link
@@ -176,7 +176,7 @@ const Footer = () => {
             >
               <ThreadsIcon color="white" />
             </Link>
-          </li>
+          </li> */}
         </ul>
       </div>
 

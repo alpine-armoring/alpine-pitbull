@@ -4,16 +4,16 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import styles from './Menu.module.scss';
 import Link from 'next/link';
-import FacebookIcon from 'components/icons/Facebook';
-import TiktokIcon from 'components/icons/Tiktok';
-import XIcon from 'components/icons/X';
+// import FacebookIcon from 'components/icons/Facebook';
+// import TiktokIcon from 'components/icons/Tiktok';
+// import XIcon from 'components/icons/X';
 import InstagramIcon from 'components/icons/Instagram';
-import YoutubeIcon from 'components/icons/Youtube';
-import LinkedinIcon from 'components/icons/Linkedin';
+// import YoutubeIcon from 'components/icons/Youtube';
+// import LinkedinIcon from 'components/icons/Linkedin';
 import MailIcon from 'components/icons/Mail';
-import MapIcon from 'components/icons/Map';
-import PhoneIcon from 'components/icons/Phone';
-import ThreadsIcon from 'components/icons/Threads';
+// import MapIcon from 'components/icons/Map';
+// import PhoneIcon from 'components/icons/Phone';
+// import ThreadsIcon from 'components/icons/Threads';
 
 interface MenuLink {
   href: string;
@@ -474,7 +474,7 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
 
         <div className={`${styles.menuContent_info}`}>
           <div className={`${styles.menuContent_contact}`}>
-            <Link
+            {/* <Link
               href="tel:+17034710002"
               className={`${styles.menuContent_contact_item}`}
               rel="nofollow noreferrer noopener"
@@ -482,7 +482,7 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
             >
               <PhoneIcon />
               1.703.471.0002
-            </Link>
+            </Link> */}
             <Link
               href="mailto:pit-bull@alpineco.com"
               className={`${styles.menuContent_contact_item}`}
@@ -493,17 +493,17 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
               Pit-Bull@AlpineCo.com
             </Link>
 
-            <div
+            {/* <div
               className={`${styles.menuContent_contact_item}`}
               onMouseOver={handleDefaultPreviewHover}
             >
               <MapIcon />
               Chantilly, Virginia, USA
-            </div>
+            </div> */}
           </div>
 
           <ul className={`${styles.menuContent_socials}`}>
-            <li className={`${styles.menuContent_socials_item}`}>
+            {/* <li className={`${styles.menuContent_socials_item}`}>
               <Link
                 href="https://www.youtube.com/c/AlpineArmoring"
                 target="_blank"
@@ -512,7 +512,7 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
               >
                 <YoutubeIcon color="white" />
               </Link>
-            </li>
+            </li> */}
             <li className={`${styles.menuContent_socials_item}`}>
               <Link
                 href="https://www.instagram.com/pitbullvehicles/"
@@ -523,7 +523,7 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
                 <InstagramIcon color="white" />
               </Link>
             </li>
-            <li
+            {/* <li
               className={`${styles.menuContent_socials_item} ${styles.menuContent_socials_item_x}`}
             >
               <Link
@@ -578,7 +578,7 @@ const OverlayMenu: React.FC<OverlayMenuProps> = ({
               >
                 <ThreadsIcon color="white" />
               </Link>
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>
