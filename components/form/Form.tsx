@@ -654,10 +654,33 @@ const Form = () => {
         <Dropdown
           label={`${lang.formCustomerType}`}
           options={[
-            lang.formCustomerTypeUSGovernment,
-            lang.formCustomerTypeForeignGovernment,
-            lang.formCustomerTypePrivate,
-            lang.formCustomerTypeIndividual,
+            {
+              label: lang.formCustomerTypeUSGovernment,
+              subOptions: [
+                lang.formCustomerTypeUSGovernmentMilitary,
+                lang.formCustomerTypeUSGovernmentFederal,
+                lang.formCustomerTypeUSGovernmentState,
+                lang.formCustomerTypeUSGovernmentCounty,
+                lang.formCustomerTypeUSGovernmentCity,
+                lang.formCustomerTypeUSGovernmentSheriff,
+              ],
+            },
+            {
+              label: lang.formCustomerTypeForeignGovernment,
+              subOptions: [
+                lang.formCustomerTypeForeignGovernmentMilitary,
+                lang.formCustomerTypeForeignGovernmentNonMilitary,
+              ],
+            },
+            lang.formCustomerTypeBusiness,
+            {
+              label: lang.formCustomerTypePrivate,
+              subOptions: [
+                lang.formCustomerTypePrivateUSResident,
+                lang.formCustomerTypePrivateNonUSResident,
+              ],
+            },
+            lang.formCustomerTypeBroker,
             lang.formCustomerTypeNGO,
             lang.formCustomerTypeOther,
           ]}
@@ -675,10 +698,18 @@ const Form = () => {
         <Dropdown
           label={`${lang.formInquiry}`}
           options={[
-            lang.formInquiry1,
-            lang.formInquiry2,
-            lang.formInquiry3,
-            lang.formInquiry4,
+            lang.formInquiryPitBullA9,
+            lang.formInquiryPitBullA12,
+            lang.formInquiryPitBullTA9,
+            lang.formInquiryPitBullTA12,
+            lang.formInquiryVans,
+            lang.formInquiryModelsOther,
+            lang.formInquiryRental,
+            lang.formInquiryPreOwned,
+            lang.formInquiryParts,
+            lang.formInquiryWarranty,
+            lang.formInquiryDealer,
+            lang.formInquiryEmployment,
             lang.formInquiryOther,
           ]}
           selectedOption={inquiry}
@@ -719,16 +750,53 @@ const Form = () => {
         <Dropdown
           label={`${lang.formHear}`}
           options={[
-            lang.formHearInstagram,
-            lang.formHearFacebook,
-            lang.formHearTikTok,
-            lang.formHearYouTube,
-            lang.formHearSearch,
+            {
+              label: lang.formHearSocialMedia,
+              subOptions: [
+                lang.formHearYouTube,
+                lang.formHearInstagram,
+                lang.formHearTikTok,
+                lang.formHearFacebook,
+                lang.formHearX,
+                lang.formHearLinkedIn,
+                lang.formHearWeChat,
+                lang.formHearSnapchat,
+                lang.formHearReddit,
+                lang.formHearSocialMediaOther,
+              ],
+            },
+            {
+              label: lang.formHearSearchEngines,
+              subOptions: [
+                lang.formHearGoogle,
+                lang.formHearBing,
+                lang.formHearYahoo,
+                lang.formHearDuckDuckGo,
+                lang.formHearBaidu,
+                lang.formHearSearchEnginesOther,
+              ],
+            },
+            {
+              label: lang.formHearAI,
+              subOptions: [
+                lang.formHearGemini,
+                lang.formHearChatGPT,
+                lang.formHearClaude,
+                lang.formHearCoPilot,
+                lang.formHearGrok,
+                lang.formHearPerplexity,
+                lang.formHearMetaAI,
+                lang.formHearMistral,
+                lang.formHearDeepSeek,
+              ],
+            },
+            lang.formHearTradeShow,
+            lang.formHearReferral,
             lang.formHearRepeat,
-            lang.formHearEmail,
             lang.formHearThird,
             lang.formHearKnew,
-            lang.formHearReferral,
+            lang.formHearArmoredVehiclesSite,
+            lang.formHearFriend,
             lang.formHearOther,
           ]}
           selectedOption={hear}
